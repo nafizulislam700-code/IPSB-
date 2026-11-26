@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+:root{font-family:'Hind Siliguri',sans-serif;color:#173b45;background:#f5faf9;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit}
+.site-header{height:78px;padding:0 max(22px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid #e4eeee}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#164b4a;font-size:13px;font-weight:600;line-height:1.2;letter-spacing:.3px}
+.brand b{display:grid;place-items:center;width:47px;height:47px;border-radius:14px;background:#087f72;color:#fff;font-size:18px;letter-spacing:0}
+.brand small{font-size:11px;letter-spacing:1.4px;color:#6b8586}
+.wa{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:#087f72;font-weight:600;border:1px solid #b8dcd5;border-radius:8px;padding:9px 16px}
+.formwrap{width:100%;flex:1}
+.eyebrow{color:#087f72;font-weight:700;font-size:13px;letter-spacing:1.5px}
+.btn{display:inline-flex;justify-content:center;align-items:center;border-radius:8px;background:#087f72;color:#fff;padding:13px 22px;font:600 16px 'Hind Siliguri',sans-serif;text-decoration:none}
+.btn:hover{background:#06695f}
+.site-footer{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px max(22px,calc((100% - 1120px)/2));background:#123d42;color:#fff;font-size:13px}
+.site-footer a{color:#bceee1;text-decoration:none}
+@media(max-width:600px){.site-header{height:70px;padding:0 16px}.site-footer{padding:18px 16px;flex-direction:column;align-items:flex-start}}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087f72">
+  <title>Appointment Request | IPSB</title>
+  <link rel="stylesheet" href="site.css">
+  <style>
+    .formwrap{max-width:760px;margin:55px auto;padding:0 18px}
+    .formcard{background:#fff;border:1px solid #dce8eb;border-radius:15px;padding:30px;box-shadow:0 12px 35px rgba(20,66,74,.06)}
+    .formcard h1{font-size:34px;margin:8px 0}
+    .formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+    label{display:block;color:#425a6b;font-size:14px;margin:12px 0}
+    input,textarea{display:block;width:100%;box-sizing:border-box;padding:12px;border:1px solid #d4e0e4;border-radius:7px;margin-top:6px;font:15px 'Hind Siliguri',sans-serif}
+    input:focus,textarea:focus{outline:2px solid #78c8bb;border-color:#087f72}
+    textarea{min-height:95px;resize:vertical}
+    .wide{grid-column:1/-1}
+    .privacy{font-size:12px;color:#758894;line-height:1.8}
+    .formcard button{border:0;cursor:pointer;margin-top:12px}
+    @media(max-width:600px){.formgrid{grid-template-columns:1fr}.wide{grid-column:auto}.formcard{padding:20px}.formcard h1{font-size:29px}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="IPSB homepage"><b>IPSB</b><span>INDIA PATIENT SERVICE<br><small>BANGLADESH</small></span></a>
+    <a class="wa" href="index.html">হোমপেজ</a>
+  </header>
+  <main class="formwrap">
+    <p class="eyebrow">PATIENT REQUEST</p>
+    <section class="formcard">
+      <h1>অ্যাপয়েন্টমেন্ট আবেদন</h1>
+      <p>নিচের তথ্য দিয়ে আবেদন পাঠান। এটি হাসপাতালের নিশ্চিত বুকিং নয়; IPSB টিম যোগাযোগ করবে।</p>
+      <form method="post" action="/appointment">
+        <div class="formgrid">
+          <label>রোগীর নাম *<input name="name" required minlength="2" maxlength="100" autocomplete="name"></label>
+          <label>মোবাইল নম্বর *<input name="phone" required minlength="7" maxlength="25" autocomplete="tel"></label>
+          <label>ইমেইল (ঐচ্ছিক)<input type="email" name="email" maxlength="120" autocomplete="email"></label>
+          <label>বর্তমান শহর/জেলা<input name="city" maxlength="80"></label>
+          <label>পছন্দের হাসপাতাল<input name="hospital" maxlength="120"></label>
+          <label>পছন্দের ডাক্তার<input name="doctor" maxlength="120"></label>
+          <label>পছন্দের তারিখ<input type="date" name="preferred_date"></label>
+          <label class="wide">অতিরিক্ত বার্তা (ঐচ্ছিক)<textarea name="message" maxlength="500" placeholder="যোগাযোগের সুবিধাজনক সময় বা সাধারণ অনুরোধ লিখুন। এখানে বিস্তারিত মেডিকেল রেকর্ড দেবেন না।"></textarea></label>
+        </div>
+        <p class="privacy">গোপনীয়তা: শুধু যোগাযোগ ও আবেদন সমন্বয়ের জন্য প্রয়োজনীয় তথ্য দিন। এই ফর্মে জাতীয় পরিচয়পত্র, পাসপোর্ট নম্বর, পেমেন্ট তথ্য বা বিস্তারিত মেডিকেল রিপোর্ট দেবেন না। তথ্য জমা দিলে IPSB আপনার সঙ্গে যোগাযোগ করতে পারবে।</p>
+        <button class="btn" type="submit">আবেদন জমা দিন</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><b>IPSB · INDIA PATIENT SERVICE BANGLADESH</b><a href="https://wa.me/8801833479101">WhatsApp 01833479101</a></footer>
+</body>
+</html>
